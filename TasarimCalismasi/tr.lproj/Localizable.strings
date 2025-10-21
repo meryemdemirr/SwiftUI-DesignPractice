@@ -1,0 +1,17 @@
+/* 
+  Localizable.strings
+  TasarimCalismasi
+
+  Created by Meryem Demir on 20.10.2025.
+  
+*/
+"pizzaBaslik" = "Etli Peynirli";
+"peynirYazi" = "Peynir";
+"sucukYazi" = "Sucuk";
+"zeytinYazi" = "Zeytin";
+"biberYazi" = "Biber";
+"teslimatSure" = "20 dk";
+"teslimatBaslik" = "Teslimat";
+"pizzaAciklama" = "Et sever, pizzanla tanışmaya hazırlan!";
+"fiyat" = "189₺";
+"buttonYazi" = "SEPETE EKLE";
